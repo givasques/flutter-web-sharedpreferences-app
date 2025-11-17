@@ -15,7 +15,7 @@ Este projeto Android foi desenvolvido com o objetivo de praticar:
 O aplicativo permite que o usuário informe seu RM, visualize legumes cadastrados para aquele RM, adicione novos legumes e exclua itens usando uma API própria.
 
 ## Funcionalidades Implementadas
-🔹 1. Consumo de API
+###  1. Consumo de API
 
 - Listagem de legumes por RM
 
@@ -25,7 +25,7 @@ O aplicativo permite que o usuário informe seu RM, visualize legumes cadastrado
 
 - Estrutura organizada em métodos (get, post, delete)
 
-🔹 2. Persistência com Shared Preferences
+### 2. Persistência com Shared Preferences
 
 - Armazena o RM informado pelo usuário
 
@@ -35,13 +35,13 @@ O aplicativo permite que o usuário informe seu RM, visualize legumes cadastrado
 
 - Leitura automática ao iniciar o app
 
-🔹 3. Listagem com carregamento (loading state)
+### 3. Listagem com carregamento (loading state)
 
 - Exibe CircularProgressIndicator enquanto a API responde
 
 - Atualização automática da lista após cadastrar ou excluir
 
-🔹 4. Formulário com validação
+### 4. Formulário com validação
 
 - Campos para imagem, título, descrição e kcal
 
@@ -49,7 +49,7 @@ O aplicativo permite que o usuário informe seu RM, visualize legumes cadastrado
 
 - Feedback via SnackBar
 
-🔹 5. Widget Personalizado: LegumeItemLista
+### 5. Widget Personalizado: LegumeItemLista
 
 - Exibe os dados do legume de forma organizada
 
